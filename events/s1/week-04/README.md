@@ -5,9 +5,9 @@
 |---|---|---|
 | Dice of Fate | dice-of-fate.md | images/s1/week-04/dice-of-fate-full.png |
 | Era Journey + магазин (Genesis Miracle) | era-journey.md | images/s1/week-04/era-journey-full.png |
-| Kingdom Duel (KvK) | kingdom-duel.md | images/s1/week-04/kvk-1-duel-details.png |
-| Строительство территории (испытание, дни 1–2) | territory-construction.md | images/s1/week-04/territory-1-missions.png |
-| Hero Development (испытание, дни 3–4) | hero-development.md | images/s1/week-04/hero-dev-1-quest.jpg |
+| Kingdom Duel (KvK) | kingdom-duel.md | images/s1/week-04/kingdom-duel-full.png |
+| Строительство территории (испытание, дни 1–2) | territory-construction.md | images/s1/week-04/territory-construction-full.png |
+| Hero Development (испытание, дни 3–4) | hero-development.md | images/s1/week-04/hero-development-full.png |
 | Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
 
 Не снято: Score Task в KvK, вкладки Deals и Individual испытаний, Подарок и Рейтинг у Строительства территории, Decor Upgrade, Yeti Invasion.
