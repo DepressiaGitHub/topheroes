@@ -8,4 +8,4 @@
 | Kingdom Duel (KvK) | kingdom-duel.md | images/s1/week-04/kvk-1-duel-details.png |
 | Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
 
-Не снято: «Счёт заданий» KvK, Hero Development, Decor Upgrade, Yeti Invasion.
+Не снято: Score Task в KvK, Hero Development, Decor Upgrade, Yeti Invasion.
