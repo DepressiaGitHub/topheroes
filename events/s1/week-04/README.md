@@ -7,7 +7,7 @@
 | Era Journey + магазин (Genesis Miracle) | era-journey.md | images/s1/week-04/era-journey-full.png |
 | Kingdom Duel (KvK) | kingdom-duel.md | images/s1/week-04/kvk-1-duel-details.png |
 | Строительство территории (испытание №1) | territory-construction.md | images/s1/week-04/territory-1-missions.png |
-| Hero Development (испытание) | hero-development.md | images/s1/week-04/hero-dev-1-quest.png |
+| Hero Development (испытание) | hero-development.md | images/s1/week-04/hero-dev-1-quest.jpg |
 | Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
 
 Не снято: Score Task в KvK, Hero Development, Decor Upgrade, Yeti Invasion.
