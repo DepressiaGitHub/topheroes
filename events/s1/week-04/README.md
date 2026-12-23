@@ -1,0 +1,11 @@
+# Season 1, неделя 4 (твинк, сервер 10964)
+Календарь S1: ../calendar.md. На 4-й неделе: Dice + KvK + Genesis Miracle.
+
+| Событие | Заметки | Картинка |
+|---|---|---|
+| Dice of Fate | dice-of-fate.md | images/s1/week-04/dice-of-fate-full.png |
+| Era Journey + магазин (Genesis Miracle) | era-journey.md | images/s1/week-04/era-journey-full.png |
+| Kingdom Duel (KvK) | kingdom-duel.md | images/s1/week-04/kvk-1-duel-details.png |
+| Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
+
+Не снято: «Счёт заданий» KvK, Hero Development, Decor Upgrade, Yeti Invasion.
