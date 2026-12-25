@@ -11,6 +11,7 @@
 | Decor Upgrade (испытание, дни 5–6) | decor-upgrade.md | images/s1/week-04/decor-upgrade-full.png |
 | Испытания KvK, общий скрин (дни 1–6) | — | images/s1/week-04/kvk-trials-week4.png |
 | Донат-паки (Night Watchers 1–2, Witch Entomologist, Tank Exclusive Gear) | packs.md | images/s1/week-04/packs-week4.png |
+| Общая картинка всех событий недели | — | images/s1/week-04/week4-overview.png |
 | Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
 
 Вкладки Deals/Individual у испытаний — платные (донат), пользователь их не снимает; пропущены намеренно.
