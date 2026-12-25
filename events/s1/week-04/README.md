@@ -10,7 +10,8 @@
 | Hero Development (испытание, дни 3–4) | hero-development.md | images/s1/week-04/hero-development-full.png |
 | Decor Upgrade (испытание, дни 5–6) | decor-upgrade.md | images/s1/week-04/decor-upgrade-full.png |
 | Испытания KvK, общий скрин (дни 1–6) | — | images/s1/week-04/kvk-trials-week4.png |
+| Донат-паки (Night Watchers 1–2, Witch Entomologist, Tank Exclusive Gear) | packs.md | images/s1/week-04/packs-week4.png |
 | Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
 
 Вкладки Deals/Individual у испытаний — платные (донат), пользователь их не снимает; пропущены намеренно.
-Ещё не снято: Score Task в KvK, Подарок и Рейтинг у Строительства территории, Yeti Invasion; донат-события — пользователь пришлёт.
+Ещё не снято: Score Task в KvK, Подарок и Рейтинг у Строительства территории, Yeti Invasion; остальные донат-паки (Christmas Wish/Limited, Pet Pack - Egg, Witch Pack) — если пришлёт.
