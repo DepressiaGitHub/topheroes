@@ -8,7 +8,8 @@
 | Kingdom Duel (KvK) | kingdom-duel.md | images/s1/week-04/kingdom-duel-full.png |
 | Строительство территории (испытание, дни 1–2) | territory-construction.md | images/s1/week-04/territory-construction-full.png |
 | Hero Development (испытание, дни 3–4) | hero-development.md | images/s1/week-04/hero-development-full.png |
-| Испытания KvK, общий скрин (дни 1–4) | — | images/s1/week-04/kvk-trials-week4.png |
+| Decor Upgrade (испытание, дни 5–6) | decor-upgrade.md | images/s1/week-04/decor-upgrade-full.png |
+| Испытания KvK, общий скрин (дни 1–6) | — | images/s1/week-04/kvk-trials-week4.png |
 | Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
 
-Не снято: Score Task в KvK, вкладки Deals и Individual испытаний, Подарок и Рейтинг у Строительства территории, Decor Upgrade, Yeti Invasion.
+Не снято: Score Task в KvK, вкладки Deals и Individual испытаний, Подарок и Рейтинг у Строительства территории, Yeti Invasion.
