@@ -15,3 +15,5 @@
 | 10 | Dice, GAR, Era Store |
 | 11 | Wheel, Guild Race, ABF |
 | 12 | Gacha (UW, все герои), Top Lord |
+
+ABF = Ancient Battlefield (подтверждено календарём недели 5 на твинке, 2026-12-28).
