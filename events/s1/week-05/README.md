@@ -6,6 +6,6 @@
 | Колесо Altar Marshal (Wheel) + магазин | wheel.md |
 | Shadow of the World Tree: Brilliance Level, Season Star | shadow-of-the-world-tree.md |
 | Календарь недели | calendar-window.md |
-| Донат-паки (Altar Marshal – Divine Power, Pet Pack – Sproutfang) | packs.md |
+| Донат-паки (Altar Marshal – Divine Power, Pet Pack – Sproutfang, Desert Prince – Masked Blade) | packs.md |
 
 Не снято: Guild Race, Island Trial, Dark Empire Invasion, Boss, Skeleton Army, Pet Ranking / Relic Race / третье испытание («L…» в календаре), Castle Skin Pack, Ancient Battlefield (стартует в конце недели), Deals-вкладки.
