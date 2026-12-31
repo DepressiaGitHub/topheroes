@@ -9,6 +9,6 @@
 | Донат-паки (Altar Marshal – Divine Power, Pet Pack – Sproutfang, Desert Prince – Masked Blade) | packs.md |
 
 Не снято: Guild Race, Island Trial, Dark Empire Invasion, Boss, Skeleton Army, Pet Ranking / Relic Race / третье испытание («L…» в календаре), Castle Skin Pack, Ancient Battlefield (стартует в конце недели), Deals-вкладки.
-- [Pet Ranking](pet-ranking.md) — квест, пороги, расчёт твинка
-- [Relic Race](relic-race.md) — ср–чт, осколки реликвий, Аркан, камни; ресурсы и расчёт на твинке
+- [Pet Ranking](pet-ranking.md) — задания, пороги, награды
+- [Relic Race](relic-race.md) — ср–чт, осколки реликвий, Аркан, камни
 - [Расписание пар по дням]: тип A (нечётные недели) пн–вт Pet Ranking, ср–чт Relic Race, пт–сб Troop Skin Trial; тип B (чётные) — стройка/исследования, развитие героев, декор
