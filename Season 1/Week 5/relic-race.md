@@ -14,4 +14,4 @@
 200 — предмет (фиолетовый) · 500 — Magic Thread ×50 · 1000 — Orichalcum/дерево ×20 · 2000 — Magic Thread ×100 · 5000 — дерево ×50 · 15000 — башня/предмет
 
 
-Файлы: images/s1/week-05/relic-race-raw.jpg (англ.), relic-race-ru-raw.png (рус.)
+Файлы: images/relic-race-raw.jpg (англ.), relic-race-ru-raw.png (рус.)

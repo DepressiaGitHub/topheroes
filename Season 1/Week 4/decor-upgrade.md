@@ -1,5 +1,5 @@
 # Decor Upgrade (испытание KvK, дни 5–6), нед. 4
-Скрин с телефона (англ.), 2026-12-25, осталось 1д 16:44: images/s1/week-04/decor-upgrade-full.png (вкладка Quest). Заголовок раздела: Routines.
+Скрин с телефона (англ.), 2026-12-25, осталось 1д 16:44: images/decor-upgrade-full.png (вкладка Quest). Заголовок раздела: Routines.
 Вкладки: Quest, Deals, Individual (Deals и Individual не сняты).
 Шкала (веха → награда): 0 → 50 (статуэтка) → 100 (10000 медалей x5) → 300 (сундук x10) → 500 (10000 медалей x15) → 1500 (сундук x20) → 4000 (финал, ваза).
 Задание (одно): Decor rating increases by 1 point — 3 очка.
