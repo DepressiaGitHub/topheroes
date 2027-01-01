@@ -6,3 +6,6 @@ Brilliance Level (Construction of Territory — вторая вкладка): т
 Пак внизу (Popular Bundles): 300 очков, 400 алмазов, 15 кристаллов, 5 сундуков и др., 4.99 USD (+50 пряников).
 Файлы: brilliance-full.png, season-star-full.png
 
+
+## Главное меню (скрин 2027-01-01, до конца сезона 23д 22:26)
+Разделы: Shadow of the World Tree (главный), Sandstorm Incoming, Tree Planting, Dune Devourer Invasion, King of the Barrens, Adventure of the Season. Нижние вкладки: Shadow of the World Tree, Season Growth, Goals, Season Star. Скрин: shadow-menu-raw.jpg
