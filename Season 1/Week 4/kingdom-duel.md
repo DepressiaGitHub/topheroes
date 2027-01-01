@@ -1,5 +1,5 @@
 # Kingdom Duel (KvK), твинк 10964, нед. 4 (снято 2026-12-24)
-Скрин (англ. клиент): images/kingdom-duel-full.png (вкладка Duel Details).
+Скрин (англ. клиент): raw/kingdom-duel-full.png (вкладка Duel Details).
 - Девиз: «Rise as the ultimate kingdom!»
 - Королевство #10964 (синие, бонус +9%) против #10961 (красные).
 - Stage end time: 2D 03:44:25.

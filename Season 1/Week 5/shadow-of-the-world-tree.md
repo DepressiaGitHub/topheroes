@@ -4,5 +4,5 @@ Brilliance Level (Construction of Territory — вторая вкладка): т
 Шкала очков → награда: 1000 → сундук x10, 2000 → кристаллы x20, 5000 → сундук x15, 10000 → x30, 30000 → x20, 80000 → x50, 240000 → большой сундук.
 Задания: 1 Dragon Crystal Dust = 100 очков; 1 Dragon Essence = 100; 16000 Timber = 1; 16000 Stones = 1; 8000 Rubies = 1.
 Пак внизу (Popular Bundles): 300 очков, 400 алмазов, 15 кристаллов, 5 сундуков и др., 4.99 USD (+50 пряников).
-Файлы: images/brilliance-full.png, season-star-full.png
+Файлы: raw/brilliance-full.png, season-star-full.png
 
