@@ -1,5 +1,5 @@
 # Era Journey + Era Exchange Store (= Genesis Miracle), твинк 10964, нед. 4 (осталось 5д 17ч)
-Картинка: raw/era-journey-full.png (исходники era-1..4).
+Картинка: era-journey-full.png (исходники era-1..4).
 Era Journey: ходилка по кольцу клеток, бросок = 1 кубик (2 в запасе), счётчик награды 0/50, авто-бросок, x2 скорость.
 Магазин (монеты Эры; лимит):
 - Genesis 5000 (1); Lucky Turkey 1999 (1)

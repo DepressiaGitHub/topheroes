@@ -3,16 +3,16 @@
 
 | Событие | Заметки | Картинка |
 |---|---|---|
-| Dice of Fate | dice-of-fate.md | raw/dice-of-fate-full.png |
-| Era Journey + магазин (Genesis Miracle) | era-journey.md | raw/era-journey-full.png |
-| Kingdom Duel (KvK) | kingdom-duel.md | raw/kingdom-duel-full.png |
-| Строительство территории (испытание, дни 1–2) | territory-construction.md | raw/territory-construction-full.png |
-| Hero Development (испытание, дни 3–4) | hero-development.md | raw/hero-development-full.png |
-| Decor Upgrade (испытание, дни 5–6) | decor-upgrade.md | raw/decor-upgrade-full.png |
+| Dice of Fate | raw/dice-of-fate.md | raw/dice-of-fate-full.png |
+| Era Journey + магазин (Genesis Miracle) | raw/era-journey.md | raw/era-journey-full.png |
+| Kingdom Duel (KvK) | raw/kingdom-duel.md | raw/kingdom-duel-full.png |
+| Строительство территории (испытание, дни 1–2) | raw/territory-construction.md | raw/territory-construction-full.png |
+| Hero Development (испытание, дни 3–4) | raw/hero-development.md | raw/hero-development-full.png |
+| Decor Upgrade (испытание, дни 5–6) | raw/decor-upgrade.md | raw/decor-upgrade-full.png |
 | Испытания KvK, общий скрин (дни 1–6) | — | raw/kvk-trials-week4.png |
-| Донат-паки (Night Watchers 1–2, Witch Entomologist, Tank Exclusive Gear) | packs.md | raw/packs-week4.png |
+| Донат-паки (Night Watchers 1–2, Witch Entomologist, Tank Exclusive Gear) | raw/packs.md | raw/packs-week4.png |
 | Общая картинка всех событий недели | — | overview.png |
-| Окно календаря | calendar-window.md | 2026-12-23-calendar-*.png |
+| Окно календаря | raw/calendar-window.md | 2026-12-23-calendar-*.png |
 
 Вкладки Deals/Individual у испытаний — платные (донат), пользователь их не снимает; пропущены намеренно.
 Ещё не снято: Score Task в KvK, Подарок и Рейтинг у Строительства территории, Yeti Invasion; остальные донат-паки (Christmas Wish/Limited, Pet Pack - Egg, Witch Pack) — если пришлёт.
