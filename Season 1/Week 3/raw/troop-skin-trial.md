@@ -20,7 +20,10 @@
 ## Пороги
 2 000 · 10 000 · 20 000 (сундуки), далее по карте 30 000 · 40 000 · 80 000 · 120 000 · 180 000 · 250 000 (скин героя, 800 Trial Coins, 20 LGM Box).
 
-## Trial Store (6д 21:26, Trial Coins)
-- Mega Deal (лимит 1): Castle Skin Box 1999, Adjudicator: The Captain 300 (уже есть), Soulmancer: Psychic Rabbit 300, Windwalker: Son of the North 300
-- Universal Exclusive Gear Shard 10 (лимит 20), Legendary Universal Relic Shard 15 (лимит 20), Legendary Universal Hero Shard 10 (лимит 20)
-- дальше в магазине: скины войск и материалы Lord Gear (по карте)
+## Trial Store (Trial Coins; полный скрин: trial-store-full.jpg)
+- Mega Deal (лимит 1): Castle Skin Box 1999; Adjudicator: The Captain 300 (есть); Soulmancer: Psychic Rabbit 300; Windwalker: Son of the North 300
+- Универсальные осколки (лимит 20): Exclusive Gear Shard 10, Legendary Relic Shard 15, Legendary Hero Shard 10
+- Troop Skin Development: Universal Legendary Troop Skin 300 (лимит 5); Tree Spirit, Dessert Knight, Skeleton Soldier, Brave Fighter, Heavy Cavalry по 300 (лимит 2)
+- Lord Gear Development: Refined Metal ×80 за 1 (лимит 1000), Magic Thread ×8 за 10 (600), Orichalcum ×6 за 10 (100), Decoration Set Choice Chest 600 (5), Tower Choice Chest 100 (3), Universal Legendary Decoration 300 (5), Universal Mythic Decoration 600 (3)
+
+Монеты приходят только из сундуков порогов (по карте: 2 000 → 20, 10 000 → 40, 20 000 → 80, 30 000 → 100, 40 000 → 150, 80 000 → 200; 20 монет за 2 000 подтверждены).
