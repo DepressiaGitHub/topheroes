@@ -1,5 +1,5 @@
 # Troop Skin Trial — основа 10969, неделя 3 (скрины 2027-01-01)
-Суперсделка на 6 дней (на скрине осталось 5д 21:27). Вкладки: Adventure Begins 2, Troop Skin Trial, Trial Store, Instant Training Perk. Рейтинг: нужно ≥250 000 очков, чтобы попасть в таблицу. Скрины: troop-skin-trial-points-combined.png (склеено из трёх: main, materials, skins в *-raw.jpg). Неофициальная карта из сети (guide-card.png) совпала с игрой.
+Суперсделка на 6 дней (на скрине осталось 5д 21:27). Вкладки: Adventure Begins 2, Troop Skin Trial, Trial Store, Instant Training Perk. Рейтинг: нужно ≥250 000 очков, чтобы попасть в таблицу. Скрины: troop-skin-trial-points-combined.png (склеено из трёх: main, materials, skins в *-raw.jpg).
 
 ## Очки
 | Действие | Очки |
