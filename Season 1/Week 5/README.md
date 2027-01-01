@@ -1,5 +1,5 @@
 # Season 1, неделя 5 (твинк 10964), скрины от 2026-12-28
-Общая картинка: images/week5-overview.png. Исходники — images/*-raw.png, обрезанные *-full.png.
+Общая картинка: overview.png (и overview.jpg). Исходники — images/*-raw.png, обрезанные *-full.png.
 
 | Событие | Файл |
 |---|---|
