@@ -4,7 +4,7 @@
 | Событие | Файл |
 |---|---|
 | Колесо Altar Marshal (Wheel) + полный магазин | raw/wheel.md |
-| Shadow of the World Tree: Brilliance Level, Construction of Territory (задания), награды за событие и за этап, Season Star | raw/shadow-of-the-world-tree.md |
+| Shadow of the World Tree: Brilliance Level, Construction of Territory (задания), награды за событие, Season Star | raw/shadow-of-the-world-tree.md |
 | Календарь недели | raw/calendar-window.md |
 | Донат-паки (Altar Marshal – Divine Power, Pet Pack – Sproutfang, Desert Prince – Masked Blade, DPS Exclusive Gear, Sacred Alliance Decoration 1) | raw/packs.md |
 
